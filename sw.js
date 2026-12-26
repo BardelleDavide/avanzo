@@ -1,5 +1,5 @@
 /* Fa funzionare l'app anche senza internet. Cambia VERSIONE quando modifichi i file. */
-const VERSIONE = 'avanzo-3';
+const VERSIONE = 'avanzo-4';
 const FILE = ['./', 'index.html', 'stile.css', 'calcoli.js', 'scenari.js', 'sync.js', 'app.js', 'Avanzo-portatile.html', 'manifest.webmanifest',
   'fonts/titoli.woff2', 'fonts/testo.woff2', 'icone/icona.svg', 'icone/icona-180.png', 'icone/icona-192.png', 'icone/icona-512.png'];
 self.addEventListener('install', e => e.waitUntil(
