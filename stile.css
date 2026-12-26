@@ -49,7 +49,7 @@ button.riga:hover .cresci{color:var(--acc)}.riga small{display:block}.riga b{fon
 .riga>button.cresci{display:flex;align-items:center;gap:10px;min-height:38px}.riga .destra{text-align:right}
 .somma b{font:720 1.15rem Titoli}.somma .cresci{font-weight:620}
 .emo{width:40px;height:40px;border-radius:13px;background:var(--tenue);display:grid;place-items:center;font-size:1.2rem;flex:none;line-height:1}.emo.in{background:var(--in-f)}.emo.out{background:var(--out-f)}.emo.grande{width:56px;height:56px;border-radius:18px;font-size:1.7rem}
-.nota{font-size:.85rem;color:var(--testo2);margin-top:10px}.nota.forte{background:var(--tenue);color:var(--testo);padding:11px 14px;border-radius:14px}
+.nota{font-size:.85rem;color:var(--testo2);margin-top:10px}.firma{font-size:.75rem;text-align:center;margin-top:20px}.nota.forte{background:var(--tenue);color:var(--testo);padding:11px 14px;border-radius:14px}
 .vuoto{color:var(--testo2);padding:12px 0}.vuoto-g{text-align:center;padding:36px 24px;display:grid;justify-items:center;gap:12px}.vuoto-g>span{font-size:3rem}.vuoto-g p{color:var(--testo2);max-width:46ch}
 .avviso{display:flex;align-items:center;gap:16px;flex-wrap:wrap;background:var(--acc-f);border-radius:22px;padding:16px 18px;margin-bottom:18px}.avviso .cresci{min-width:200px}.avviso p{font-size:.92rem;color:var(--testo2)}.avviso .emo{background:var(--carta)}
 .allerta{background:var(--out-f);border-radius:14px;padding:11px 14px;font-size:.92rem;margin-bottom:10px}
